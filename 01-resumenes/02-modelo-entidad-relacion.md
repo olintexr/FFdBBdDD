@@ -208,7 +208,7 @@ El modelo E‑R es fundamental porque:
 
 - Representa la **estructura conceptual** de los datos.  
 - Facilita la comunicación entre analistas y usuarios.  
-- Es la base del diseño lógico y físico de la BD.  
+- Es la base del diseño lógico de la BD.  
 - Permite detectar errores y redundancias tempranas.  
 - Visualiza el sistema antes de implementarlo.
 
